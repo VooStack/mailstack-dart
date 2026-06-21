@@ -1,0 +1,22 @@
+name: mailstack
+description: Official Dart SDK for the MailStack email API — send transactional email, manage sending domains and templates, stream delivery events, and verify webhooks.
+version: 0.1.0
+repository: https://github.com/VooStack/mailstack-dart
+homepage: https://mailstack.voostack.com
+documentation: https://mailstack.voostack.com/docs/sdks/flutter
+topics:
+  - email
+  - api
+  - transactional-email
+  - mailstack
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  http: ^1.2.0
+  crypto: ^3.0.0
+
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^4.0.0
